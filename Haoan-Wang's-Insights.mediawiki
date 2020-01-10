@@ -1,0 +1,6 @@
+__TOC__
+
+== Coding Languages learning & natural language learning ==
+*trigger event: Not familiar with R language (Jan 10). 
+*Learning coding languages (CL) is no different from learning English and French. '''Frequent Revision is KEY'''
+
