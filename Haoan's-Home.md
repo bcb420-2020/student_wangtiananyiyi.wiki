@@ -1,7 +1,7 @@
 
 ## Table of Contents 
 * [Bio](#Bio)
-* [Course Journal](#Course Journal)
+* [Course Journal](#Course_Journal)
 * [Insights](#insights)
 
 ## Bio
