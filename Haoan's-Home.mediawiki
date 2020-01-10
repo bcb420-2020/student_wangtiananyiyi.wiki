@@ -1,14 +1,11 @@
 
-## Table of Contents 
-* [Bio](#Bio)
-* [Course Journal](#Course_Journal)
-* [Insights](#insights)
+__TOC__
 
-## Bio
+== Bio ==
 * **Name:** Haoan Wang
 * **Github Handle:** wangtiananyiyi
 * **Link to course Repo:** https://github.com/bcb420-2020/student_wangtiananyiyi
 
-## Course Journal
+== Course Journal ==
 
-## Insights
+== Insights ==
