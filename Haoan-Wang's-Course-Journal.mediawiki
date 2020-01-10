@@ -1,8 +1,9 @@
-# Journal 1  - Course Setup 
+
 
 __TOC__
 
- 
+=Journal 1 Initial Setup =
+
 === Date and Time ===
 * Started: Friday, Jan 10, 2020
 * Complete: Friday, Jan 10, 2020
