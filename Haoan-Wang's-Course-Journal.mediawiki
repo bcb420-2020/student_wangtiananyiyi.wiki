@@ -16,10 +16,10 @@ __TOC__
 
 
 === Progress ===
-# Establish new repo "student_wangtiananyiyi" https://github.com/bcb420-2020/student_wangtiananyiyi
-# Establish Course wiki Journal page in repo https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Haoan-Wang's-Course-Journal
-# Start Journal #1
-# Add Course wiki Journal and repo links to the course's Student Wiki Page. [ https://github.com/bcb420-2020/Student_Wiki/wiki | Here ]
+# Establish new repo "student_wangtiananyiyi" [ https://github.com/bcb420-2020/student_wangtiananyiyi ]
+# Establish Course Journal page in repo [ https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Haoan-Wang's-Course-Journal ]
+# Start Journal #1 
+# Add Course wiki Journal and repo links to the course's [ https://github.com/bcb420-2020/Student_Wiki/wiki | Student Wiki Page].
 # Download docker
 # Create a new image and container from bcb420 Dockerfile
 
