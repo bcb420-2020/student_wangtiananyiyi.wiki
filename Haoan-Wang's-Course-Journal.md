@@ -9,7 +9,7 @@ Welcome to the student_wangtiananyiyi wiki!
 4. [Conclusions](#Conclusions)
 5. [Notes](#Notes)
 6. [Confusions](#Confusions)
-7. [Future Directions/To Do](#Future Directions/To Do)
+7. [Future Directions/To Do](#Future_Directions/To_Do)
  
 
 ### Date and Time ###
