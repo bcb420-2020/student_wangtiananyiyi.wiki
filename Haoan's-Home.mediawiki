@@ -2,9 +2,10 @@
 __TOC__
 
 == Bio ==
-* **Name:** Haoan Wang
-* **Github Handle:** wangtiananyiyi
-* **Link to course Repo:** https://github.com/bcb420-2020/student_wangtiananyiyi
+* Name: Haoan Wang
+* Github Handle: wangtiananyiyi
+* Link to course Repo: https://github.com/bcb420-2020/student_wangtiananyiyi
+  
 
 == Course Journal ==
 
