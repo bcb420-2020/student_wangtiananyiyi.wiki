@@ -1,7 +1,7 @@
-Welcome to the student_wangtiananyiyi wiki!
+
 ## Table of Contents 
 * [Bio](#Bio)
-* [Course wiki Journal]
+* [Course Journal](#Course Journal)
 * [Insights](#insights)
 
 ## Bio
@@ -9,6 +9,6 @@ Welcome to the student_wangtiananyiyi wiki!
 * **Github Handle:** wangtiananyiyi
 * **Link to course Repo:** https://github.com/bcb420-2020/student_wangtiananyiyi
 
-## Course wiki Journal
+## Course Journal
 
 ## Insights
