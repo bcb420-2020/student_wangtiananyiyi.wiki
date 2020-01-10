@@ -1,0 +1,42 @@
+# Journal 1  - Course Setup 
+
+__TOC__
+
+ 
+=== Date and Time ===
+* Started: Friday, Jan 10, 2020
+* Complete: Friday, Jan 10, 2020
+* Duration estimation: 
+* Duration de facto:
+
+=== Objectives ===
+# Set up Course wiki Journal & repo 
+# Start the very first course journal
+# Docker ( Download , Installation , learn )
+
+
+=== Progress ===
+# Establish new repo "student_wangtiananyiyi" https://github.com/bcb420-2020/student_wangtiananyiyi
+# Establish Course wiki Journal page in repo
+# Start Journal #1
+# Add Course wiki Journal and repo links to the course's Student Wiki Page. 
+# Download docker
+# Create a new image and container from bcb420 Dockerfile
+
+=== Conclusions ===
+*Unlike BCH441, BCB420 uses Github instead of Wiki for course journal
+
+=== Notes ===
+===== Docker =====
+===== New / Confused Terms =====
+*Sandbox : testing environment, https://en.wikipedia.org/wiki/Sandbox_(software_development)
+
+===== ??? Questions / Confusions ???
+===== To Do =====
+* Review R language
+* Learn HTML formatting 
+
+
+
+
+
