@@ -35,7 +35,7 @@ Welcome to the student_wangtiananyiyi wiki!
 *Unlike BCH441, BCB420 uses Github instead of Wiki for course journal
 
 ### Notes ###
-*(unrelated to course material) Start Early ! 
+====Docker====
 
 ### Confusions ###
 * N/A 
