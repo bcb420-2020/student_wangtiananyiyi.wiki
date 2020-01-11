@@ -18,21 +18,24 @@ __TOC__
 
 === Progress ===
 
-=====Course Preparation=====
+=====Git & Github ======
+
+#Download and Install [ https://git-scm.com/downloads Git]
+#Download and install [ https://desktop.github.com/ Github]
 # Establish [https://github.com/bcb420-2020/student_wangtiananyiyi new repo]
 # Establish [ https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Haoan-Wang's-Course-Journal Course Journal page ] in repo 
 # Start Journal #1 
 # Add Course wiki Journal and repo links to [https://github.com/bcb420-2020/Student_Wiki/wiki BCH420 Student Wiki Page].
 
 =====Docker=====
-
-Task : Create a new image and container from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile bcb420 Dockerfile]
-
+=======Task======
+Create a new image and container from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile bcb420 Dockerfile]
+=======Steps======
 Following Tutorials at https://docs.docker.com/docker-hub/
-
 * Download [https://hub.docker.com/?overlay=onboarding Docker]
   Download and Install [ https://git-scm.com/downloads Git]
   Download and install [ https://desktop.github.com/ Github]
+* Register for an account in Docker
 * Building an image - cheers2019 - in Docker 
 * Clone [https://hub.docker.com/?overlay=onboarding Tutorial Page ]
 * Create BCB420 Docker file container and image
