@@ -28,9 +28,9 @@ __TOC__
 # Add Course wiki Journal and repo links to [https://github.com/bcb420-2020/Student_Wiki/wiki BCH420 Student Wiki Page].
 
 =====Docker=====
-=======Task======
+======Task======
 Create a new image and container from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile bcb420 Dockerfile]
-=======Steps======
+======Steps======
 Following Tutorials at https://docs.docker.com/docker-hub/
 * Download [https://hub.docker.com/?overlay=onboarding Docker]
   Download and Install [ https://git-scm.com/downloads Git]
@@ -50,18 +50,14 @@ Following Tutorials at https://docs.docker.com/docker-hub/
 *Using Docker will be a major theme of this course. 
 
 === Notes ===
+===== Key Terms =====
+*Dockerfile: a txt file with list of steps to create images. Format of Dockerfile is very strict [https://docs.docker.com/engine/reference/builder/]
+*image: A template for creating environment . A a bundle of codes, software and operating system that run containers)
+*container: testing environment.
 
-Dockerfile: a txt file with list of steps to create images. Format of Dockerfile is very strict [https://docs.docker.com/engine/reference/builder/]
-
-image: A template for creating environment . A a bundle of codes, software and operating system that run containers)
-
-container: testing environment.
-
-To sum up: 
+===== Brief sum up =====
 Dockerfile '''build''' image 
 image ''' run ''' containers
-
-
 
 ===== New / Confused Terms =====
 *Sandbox : testing environment, https://en.wikipedia.org/wiki/Sandbox_(software_development)
