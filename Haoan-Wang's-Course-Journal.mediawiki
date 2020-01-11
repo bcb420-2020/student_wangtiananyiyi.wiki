@@ -33,12 +33,18 @@ Following Tutorials at https://docs.docker.com/docker-hub/
 * Download [https://hub.docker.com/?overlay=onboarding Docker]
   Download and Install [ https://git-scm.com/downloads Git]
   Download and install [ https://desktop.github.com/ Github]
+* Building an image - cheers2019 - in Docker 
 * Clone [https://hub.docker.com/?overlay=onboarding Tutorial Page ]
-* Build an image in Docker 
 * Create BCB420 Docker file container and image
-# Cloning the repository : command ' git clone https://github.com/bcb420-2020/General_Course_Info.git '
-#Building container:  command 'docker build -t tsmnbx/bcb420 .'        '''''Timeconsuming Step'''''
-#Sharing the image: command 'docker login && docker push tsmnbx/bcb420'
+* Cloning the repository with command ' git clone https://github.com/bcb420-2020/General_Course_Info.git '
+* Building container with command 'docker build -t tsmnbx/bcb420 .'        
+#'''''Timeconsuming Step'''''
+#Adding <tt> bioconductor/release_core2 </tt> to repository
+
+
+ The command '/bin/sh -c install2.r     -d TRUE -e     -r "https://cran.rstudio.com"     -r "http://www.bioconductor.org/packages/release/bioc"     TCGAbiolinks     RTCGAToolbox' returned a non-zero code: 1
+
+
   
   
 
