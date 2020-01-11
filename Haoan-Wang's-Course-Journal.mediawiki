@@ -7,8 +7,8 @@ __TOC__
 === Date and Time ===
 * Started: Friday, Jan 10, 2020
 * Complete: Friday, Jan 10, 2020
-* Duration estimation: 
-* Duration de facto:
+* Duration estimation: 1 hour 
+* Duration de facto: 4.5 hours 
 
 === Objectives ===
 # Set up Course wiki Journal & repo 
@@ -37,7 +37,7 @@ Following Tutorials at https://docs.docker.com/docker-hub/
 * Build an image in Docker 
 * Create BCB420 Docker file container and image
 # Cloning the repository : command ' git clone https://github.com/bcb420-2020/General_Course_Info.git '
-#Building container:  command 'docker build -t tsmnbx/bcb420 .'
+#Building container:  command 'docker build -t tsmnbx/bcb420 .'        '''''Timeconsuming Step'''''
 #Sharing the image: command 'docker login && docker push tsmnbx/bcb420'
   
   
