@@ -17,18 +17,39 @@ __TOC__
 
 
 === Progress ===
+
+=====Course Preparation=====
 # Establish [https://github.com/bcb420-2020/student_wangtiananyiyi new repo]
 # Establish [ https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Haoan-Wang's-Course-Journal Course Journal page ] in repo 
 # Start Journal #1 
 # Add Course wiki Journal and repo links to [https://github.com/bcb420-2020/Student_Wiki/wiki BCH420 Student Wiki Page].
-# Download docker
-# Create a new image and container from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile bcb420 Dockerfile]
+
+=====Docker=====
+
+Task : Create a new image and container from [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile bcb420 Dockerfile]
+
+Following Tutorials at https://docs.docker.com/docker-hub/
+
+* Download [https://hub.docker.com/?overlay=onboarding Docker]
+  Download and Install [ https://git-scm.com/downloads Git]
+  Download and install [ https://desktop.github.com/ Github]
+* Clone [https://hub.docker.com/?overlay=onboarding Tutorial Page ]
+* Build an image in Docker 
+* Create BCB420 Docker file container and image
+# Cloning the repository : command ' git clone https://github.com/bcb420-2020/General_Course_Info.git '
+#Building container:  command 'docker build -t tsmnbx/bcb420 .'
+#Sharing the image: command 'docker login && docker push tsmnbx/bcb420'
+  
+  
 
 === Conclusions ===
 *Unlike BCH441, BCB420 uses Github instead of Wiki for course journal
+*Using Docker will be a major theme of this course. 
+
 
 === Notes ===
-===== Docker =====
+Docker:
+
 ===== New / Confused Terms =====
 *Sandbox : testing environment, https://en.wikipedia.org/wiki/Sandbox_(software_development)
 
