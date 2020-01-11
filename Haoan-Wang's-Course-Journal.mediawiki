@@ -48,12 +48,22 @@ Following Tutorials at https://docs.docker.com/docker-hub/
 
 
 === Notes ===
-Docker:
+
+Dockerfile: a txt file with list of steps to create images. Format of Dockerfile is very strict [https://docs.docker.com/engine/reference/builder/]
+
+image: A template for creating environment . A a bundle of codes, software and operating system that run containers)
+
+container: testing environment 
+
+Dockerfile '''build''' image 
+image ''' run ''' containers
+
+
 
 ===== New / Confused Terms =====
 *Sandbox : testing environment, https://en.wikipedia.org/wiki/Sandbox_(software_development)
 
-===== '''???''' Questions / Confusions '''???''' =====
+===== Questions / Confusions '''???''' =====
 N/A
 ===== To Do =====
 * Review R language
