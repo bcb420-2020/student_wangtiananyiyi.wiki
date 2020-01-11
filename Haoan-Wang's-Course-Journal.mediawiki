@@ -38,20 +38,13 @@ Following Tutorials at https://docs.docker.com/docker-hub/
 * Create BCB420 Docker file container and image
 * Cloning the repository with command ' git clone https://github.com/bcb420-2020/General_Course_Info.git '
 * Building container with command 'docker build -t tsmnbx/bcb420 .'        
-#'''''Timeconsuming Step'''''
+#'''Timeconsuming Step'''
 #Adding <tt> bioconductor/release_core2 </tt> to repository
-
-
  The command '/bin/sh -c install2.r     -d TRUE -e     -r "https://cran.rstudio.com"     -r "http://www.bioconductor.org/packages/release/bioc"     TCGAbiolinks     RTCGAToolbox' returned a non-zero code: 1
-
-
-  
-  
 
 === Conclusions ===
 *Unlike BCH441, BCB420 uses Github instead of Wiki for course journal
 *Using Docker will be a major theme of this course. 
-
 
 === Notes ===
 
@@ -59,8 +52,9 @@ Dockerfile: a txt file with list of steps to create images. Format of Dockerfile
 
 image: A template for creating environment . A a bundle of codes, software and operating system that run containers)
 
-container: testing environment 
+container: testing environment.
 
+To sum up: 
 Dockerfile '''build''' image 
 image ''' run ''' containers
 
