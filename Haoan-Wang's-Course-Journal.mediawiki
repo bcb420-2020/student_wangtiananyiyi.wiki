@@ -51,6 +51,7 @@ Following Tutorials at https://docs.docker.com/docker-hub/
 
 === Notes ===
 ===== Key Terms =====
+*Docker: Virtual, containerized environment. No compatibility issues with any operating system.   [https://www.youtube.com/watch?v=_dfLOzuIg2o What is Docker in 5 minutes] 
 *Dockerfile: a txt file with list of steps to create images. Format of Dockerfile is very strict [https://docs.docker.com/engine/reference/builder/]
 *image: A template for creating environment . A a bundle of codes, software and operating system that run containers)
 *container: testing environment.
@@ -67,6 +68,8 @@ N/A
 ===== To Do =====
 * Review R language
 * Learn HTML formatting 
+
+
 
 
 
