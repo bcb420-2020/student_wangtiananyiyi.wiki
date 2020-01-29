@@ -69,13 +69,26 @@ N/A
 * Review R language
 * Learn HTML formatting 
 
-=[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set Assignment 1]=
-Assignment 1 aims to set up a dataset with which I will be using for Assignment 2 and Assignment 3.
-[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set Assignment 1]
+=Assignment 1=
+
+=== Date and Time ===
+* Started: Sunday , Jan 27, 2020
+* Complete: Friday, Jan , 2020
+* Duration estimation: 4 hours
+* Duration de facto: 
+
+=== Objectives ===
+Objective:
+[[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set Assignment 1] aims to set up a dataset with which I will be using for Assignment 2 and Assignment 3.
+
+
+=== Progress ===
+# Dataset selection 
 
 
 
 
+=== Conclusions & Outlook ===
 
 
 
