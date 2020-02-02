@@ -92,11 +92,15 @@ Objective:
 # Perform the "five-prong test" described in [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment 1 instruction page]
 * 1 Native, Healthy human
 * 2 Physiological response
-* 3 Full-coverage of genes ( a wide range of primers on the Microarray plate 
- ( Insight!Term regarding Microarray need strengthen!) 
+* 3 Full-coverage of genes ( a wide range of primers on the Microarray plate. (Insight!Term regarding Microarray need strengthen!) 
 * 4 High quality experiment: # must be published after 2012 # mature experiment platform. # sufficient replicates performed
+
+
 # Dataset '''REJECTED''' 
- Reason: No healthy human group. This article would have made an excellent choice- with the most recent publish date of any datasets at Dec 31, 2019. However, it failed to fulfills all but one (#1) prong because both test and control group  involve MDD-diagnosed patients. That is, MDD patients in test group are administered with prozac while MDD patients in the control group receive placebo. 
+*Reason: No healthy human group. This article would have made an excellent choice- with the most recent publish date of any datasets at Dec 31, 2019. However, it failed to fulfills all but one (#1) prong because both test and control group  involve MDD-diagnosed patients. That is, MDD patients in test group are administered with prozac while MDD patients in the control group receive placebo. 
+
+
+#[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664] fulfills all five prongs. Its publication date is Dec 04, 2019. 
 
 
 
