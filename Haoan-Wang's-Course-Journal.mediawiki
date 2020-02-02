@@ -70,20 +70,37 @@ N/A
 * Learn HTML formatting 
 
 =Assignment 1=
-
+[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment 1 instruction page]
 === Date and Time ===
 * Started: Sunday , Jan 27, 2020
-* Complete: Friday, Jan , 2020
+* Complete: Friday, Feb , 2020
 * Duration estimation: 4 hours
 * Duration de facto: 
 
 === Objectives ===
 Objective:
-[[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set Assignment 1] aims to set up a dataset with which I will be using for Assignment 2 and Assignment 3.
+[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set Assignment 1] aims to set up a dataset with which I will be using for Assignment 2 and Assignment 3.
 
 
 === Progress ===
-# Dataset selection 
+======  Dataset selection ======
+# Go to [https://www.ncbi.nlm.nih.gov/geo/ GEO] -> "Query & Browse " top -> "Search GEO Dataset" first in the drop-down menu. -> [https://www.ncbi.nlm.nih.gov/gds/ GEO Dataset]
+# In the search window, I input " Major Depressive Disorder " to search for datasets relate to genes involved in Major Depressive Disorder (MDD)
+# Choose "Homo sapiens" at the top-right corner. 
+* Reason: We are only interested in human genomes in this course. 
+# Choose the first dataset named "Expression data from children and adolescents treated with Fluoxetine"
+# Perform the "five-prong test" described in [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment 1 instruction page]
+* 1 Native, Healthy human
+* 2 Physiological response
+* 3 Full-coverage of genes ( a wide range of primers on the Microarray plate 
+ ( Insight!Term regarding Microarray need strengthen!) 
+* 4 High quality experiment: # must be published after 2012 # mature experiment platform. # sufficient replicates performed
+# Dataset '''REJECTED''' 
+ Reason: No healthy human group. This article would have made an excellent choice- with the most recent publish date of any datasets at Dec 31, 2019. However, it failed to fulfills all but one (#1) prong because both test and control group  involve MDD-diagnosed patients. That is, MDD patients in test group are administered with prozac while MDD patients in the control group receive placebo. 
+
+
+
+
 
 
 
