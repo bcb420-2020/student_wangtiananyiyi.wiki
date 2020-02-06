@@ -110,6 +110,39 @@ Objective:
 # Looking for how to use getGEOSuppFiles() in [getGEOSuppFiles - GEOquery package ?- recognize GEO accession number & no parsing of downloaded file getGEOSuppFiles]
 # Downloading GSE125664 '''inside RStudio''' from NCBI GEO with getGEOSuppFiles() function - downloaded dataset without directly downloading from NCBI GEO. 
 # 
+# use read.csv to read GSE125664 into RStudio as data frames. The new data frame is named as "expected" . Now ready for future manipulation ! 
+
+
+===== Manipulation of GSE125664 data (exp) ======
+
+# On colname(exp), I was surprised by that the first column name is ""
+# Hence, remove the first column and reassign it as a new column in the end - Name column 10 
+# Checking if duplicates exists. If numbers from dim(exp) and length(unique(exp$name)) are the same, then no 
+two genes share the same name. Otherwise, this data frame does not fulfill the requirement of relational data model 
+# dim(): - as in "dimension"- gives total the number of rows and the number of columns. In exp, there are 22351 rows, which means '''22351''' different genes. 
+# unique(exp$name):
+Unique() displays ALL names but not for replicates. For replicates, only one replicate is retrieved and shown by the unique() function. unique(exp$name) gives 
+#length (unique (exp$name)): shows the number of genes without showing replicates. It gives '''22349'''
+# Clearly, there's a difference between 22351 and 22349. Hence, one can conclude that THERE MUST BE 2 - 22351 MINUS 22349- replicates. It can be 2 replicates of a same gene, or one replicate of two different genes. Will find out next
+# table() function: displays all elements and its numbers in the dataset. 
+'''! table() can be easily confused with building a table in RStudio. To the Contrary, '''table''' is a distinct R data type.)'''
+# The following result stood out after gTable [ gTable > 1 ]
+    1-Mar    2-Mar
+       2        2
+# Therefore, these genes with their corresponding rows need to be removed and '''filtered out'''. Otherwise,
+exp is NOT a valid relational data model and further manipulation at its current form will creates error in RStudio.
+
+=====Cleaning duplicates in exp =====
+I used the following code to filter: 
+
+ exp <- exp[!(exp$name %in% c("1-Mar", "2-Mar")), ] 
+
+Now exp has NO duplicate 'primary keys'
+
+=====Filtering with edgeR=====
+
+
+
 
 
 
