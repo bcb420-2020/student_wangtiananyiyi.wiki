@@ -102,6 +102,16 @@ Objective:
 
 #[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664] fulfills all five prongs. Its publication date is Dec 04, 2019. 
 
+===== Downloding dataset ====
+# Downloading GSE125664 from Gene Expression Omnibus (GEO) to my machine. 
+# In RStudio, '''Download''' the "Biocmanager" package and '''install''' the GEOquery package, before '''Library''' the package to be read into RStudio from my machine, as the step above.
+'''MISTAKE RECORD''' : In '''Biocmanager::install (GEOquery)''', install is the '''function''' 
+# After '''GEOquery''' is installed, 
+# Looking for how to use getGEOSuppFiles() in [getGEOSuppFiles - GEOquery package ?- recognize GEO accession number & no parsing of downloaded file getGEOSuppFiles]
+# Downloading GSE125664 '''inside RStudio''' from NCBI GEO with getGEOSuppFiles() function - downloaded dataset without directly downloading from NCBI GEO. 
+# 
+
+
 
 
 
