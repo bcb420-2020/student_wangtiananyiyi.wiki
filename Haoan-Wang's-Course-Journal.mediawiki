@@ -88,12 +88,13 @@ Objective:
 # In the search window, I input " Major Depressive Disorder " to search for datasets relate to genes involved in Major Depressive Disorder (MDD)
 # Choose "Homo sapiens" at the top-right corner. 
 * Reason: We are only interested in human genomes in this course. 
-# Choose the first dataset named "Expression data from children and adolescents treated with Fluoxetine"
+# Choose the first dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128387 GSE128387] named "Expression data from children and adolescents treated with Fluoxetine"
 # Perform the "five-prong test" described in [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment 1 instruction page]
-* 1 Native, Healthy human
-* 2 Physiological response
-* 3 Full-coverage of genes ( a wide range of primers on the Microarray plate. (Insight!Term regarding Microarray need strengthen!) 
-* 4 High quality experiment: # must be published after 2012 # mature experiment platform. # sufficient replicates performed
+* 1) Native, Healthy human
+* 2) Physiological response
+* 3) Full-coverage of genes ( a wide range of primers on the Microarray plate. (Insight!Term regarding Microarray need strengthen!) 
+* 4) High quality experiment: # must be published after 2012 # mature experiment platform. # sufficient replicates performed
+* 5) Experiment of interest.
 
 
 # Dataset '''REJECTED''' 
