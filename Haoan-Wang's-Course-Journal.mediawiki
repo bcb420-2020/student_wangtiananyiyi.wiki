@@ -140,20 +140,46 @@ I used the following code to filter:
 
 Now exp has NO duplicate 'primary keys'
 
-=====Filtering with edgeR=====
+=====cpm with edgeR=====
+# Downloading edgeR package to my machine. BioManager::Install(edgeR)
+# Library() the package into RStudio
+# remove the name column of my dataset exp
+# apply cpm (counts per million) in edgeR to normalize data, calling the new nine-column, post-cpm dataset '''cpms'''
+# reassign the removed tenth column, aka the name column, back to cpms and rename it back to exp. 
+# Now the exp dataset is calibrated by cpm while remain intact with all other information.
 
+=====Filtering out weakly/ non-informative data =====
+# Keep is defined as the ' sieve' of the filter. 
+# With keep, only informative data are retained, and the newly filtered dataset is named exp.filtered
+# The weakly / non-informative are those rows with no more than 2 replications having values less or equal to 1. 
 
+=====Normalization =====
+# applying cpm to exp.filtered 
+# applying log2 to exp.filtered to "beautify" the dataset into clearly observable ranges. 
+# Now the exp.filtered is normalized and will be referred as "post-normalization" subsequently.
+=====Plotting Box Plot=====
+# plotting the pre-normalized - log2( exp.filtered)- box plot 
+# plotting the post-normalized- log2(cpm(exp.filtered)))- box plot 
+# Comparing pre- and post-normalization shows that post-normalized data are all on the compared on the same footing, thus much more easily observed and informative between replicates and conditions. 
 
-
-
-
-
-
-
-
-
+=====Plotting Density Plot=====
+#Just like box plot, both pre- and post-normalized dataset are plotted
+#Contrary to the box plot, the two density plot do not differ much. 
+#Thus, for my dataset, despite required to plot the density plot, it is not as a good choice as the box plots.
+#In my opinion, this is because even before normalization, my data was almost ready for comparison, suggesting the high-quality of the experiment performed from which the dataset was obtained. 
+#'''If not were for course requirement, density plot can be left out and only conserve the box plots.
 
 === Conclusions & Outlook ===
+# A dataset is selected and filtered and plotted. 
+# Not all plot types are suitable for all dataset. 
+# In my case, density plot does not offer much information as in box plot. Had it not for course requirement, I would have not included density plot in my codes. 
+# Further actions on the dataset include examine differential expressions and assignment #2. 
 
+=== Reference ===
 
+bcb420-2020. “bcb420-2020/General_Course_Info.” GitHub. Accessed February 8, 2020. https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment#1#interpret-and-document.
+
+Chen, Yunshun, Aaron T. L. Lun, and Gordon K. Smyth. “Differential Expression Analysis of Complex RNA-Seq Experiments Using EdgeR.” Statistical Analysis of Next Generation Sequencing Data, 2014, 51–74. https://doi.org/10.1007/978-3-319-07212-8_3.
+
+Vadodaria, Krishna C., Yuan Ji, Michelle Skime, Apua Paquola, Timothy Nelson, Daniel Hall-Flavin, Callie Fredlender, et al. “Serotonin-Induced Hyperactivity in SSRI-Resistant Major Depressive Disorder Patient-Derived Neurons.” Molecular Psychiatry 24, no. 6 (2019): 795–807. https://doi.org/10.1038/s41380-019-0363-y.
 
