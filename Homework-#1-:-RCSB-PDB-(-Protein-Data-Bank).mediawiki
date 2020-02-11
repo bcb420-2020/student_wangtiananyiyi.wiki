@@ -36,6 +36,7 @@ Date Completed : 2020-02-11
 
 ==== When and where was it published? ====
 
+* The [https://www.rcsb.org/stats/growth/overall graph] shows the release year and publication volume. 
 * According to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], PDB was established in 1971 
 * Location of first establishment is at the Brookhaven National Laboratory in Upton, New York.
 
@@ -46,6 +47,8 @@ Date Completed : 2020-02-11
 * Now, almost all of RCSB PDB data are published and freely accessible to everyone, according to [https://www.rcsb.org/pages/about-us/index About_RCSB_PDB] 
 
 ==== Is this annotation set updated regularly or is it a static source? ====
+
+
 
 * RCSB PDB is not only updated regularly, but also updated more constantly than PDBe, PDBj and BMRB. 
 * Reason: RCSB PDB receive data both directly and indirectly through PDBj, PDBe and BMRB.
