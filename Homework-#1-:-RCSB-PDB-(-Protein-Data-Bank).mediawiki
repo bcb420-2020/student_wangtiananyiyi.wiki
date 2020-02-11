@@ -12,28 +12,49 @@ At the end of Feb 4th class, we were told to choose an annotated gene database o
 
 [https://www.rcsb.org Protein Data Bank](PDB) is the annotation dataset of human genes that I selected. 
 
+== Progression == 
+
+# Selected ''' Research Collaboratory for Structural Bioinformatics Protein Database ''', or '''RCSB PDB''' in short.
+# Created Wiki page for the homework
+# Input this website and PDB on student wiki.
+# Later realized that PDB includes four member databases, and RCSB PDB is only one of them. 
+# However, RCSB PDB is chosen over the other three because RCSB PDB has the added role of archive keeper. That is, RCSB PDB has copies of data from PDBe, PDBj and BMRB, but NOT the reverse. 
+
 == Homework questions == 
-What sort of data is it? 
+# What sort of data is it? 
 
-*[https://www.rcsb.org Protein Data Bank](PDB), albeit what its name containing solely protein, include three-dimensional (3D) structural information from both '''protein''' and ''''nucleic acid'''. 
-*Three ways- X-Crystallography(XRC), Nuclear Magnetic Resonance spectroscopy (NMR spectroscopy), and cryogenic electron microscopy (cryo-EM) 
+*[https://www.rcsb.org Protein Data Bank](RCSB_PDB), albeit what its name mentioning solely protein, include three-dimensional (3D) structural data from both '''protein''' and ''''nucleic acid'''. 
+* XML format is available since 2005 on [http://pdbml.wwpdb.org PDBML].
+*Three ways- X-Crystallography(XRC), Nuclear Magnetic Resonance spectroscopy (NMR spectroscopy), and cryogenic electron microscopy (cryo-EM) to collect these data. 
 *Data were contributed by biochemist around the world. 
+*RCSB PDB has the most comprehensive among all four member PDBs. 
+*Metaphorically, RCSB is the Robarts library as the ultimate archive keeper, while PDBe, PDBj and BMRB are college libraries. You can always find in Robarts one copy of each book unique to Gerstein and Kelly Library. But Gerstein and Kelly Library do not have the same amount of book as Robarts. 
+
+# What sort of information does it offer us?
+
+3D structural information of Protein and Nucleic Acid. In fact, according to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], RCSB PDB was the first of its kind- a database for 3D macromolecular structures- when it was established in 1971, with the vision that PDB will provide 3D macromolecular data freely and publicly worldwide. 
+
+# When and where was it published? 
+
+According to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], PDB was established in 1971 at Brookhaven National Laboratory in Upton, New York.
 
 
 
+# Was it published?
 
-What sort of information does it offer us?
+Yes! PDB data is published and freely accessible to everyone, according to [https://www.rcsb.org/pages/about-us/index About_RCSB_PDB] 
 
-When and where was it published? 
+# Is this annotation set updated regularly or is it a static source?
 
-Was it published?
+RCSB PDB is updated constantly as it not only directly accepts data from biochemist, but also new ones from PDBj, PDBe and BMRB. RCSB PDB's higher frequency of updating and integrating scientists from all over the world is one of the core reasons I favour and chose PDB as my annotated data base. 
 
-Is this annotation set updated regularly or is it a static source?
-
-Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+# Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 How is the data formatted and released? Does it exist in some sort of standard file format?
 
-What identifiers are associated with these annotations?
+Data can be downloaded from [https://www.rcsb.org/pages/download_features#Structures]. 
 
+# What identifiers are associated with these annotations?
+
+All four members of PDB use the same PDB identifier.  PDB identifiers are characterized by its four-character alphanumeric identifier, or PDB ID. For example, [https://www.rcsb.org/structure/3I40 3I40] is the PDB ID for Human Insulin. 
 
 
