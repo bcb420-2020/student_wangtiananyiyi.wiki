@@ -2,15 +2,13 @@ __TOC__
 
 ==Time==  
 Estimate: 1 hour 
-Actual: 
-Date Started:
-Date Completed
+Actual: 2 hours 40 minutes
+Date Started: 2020-02-10
+Date Completed : 2020-02-11
 
 == Background ==
 
-At the end of Feb 4th class, we were told to choose an annotated gene database of human and answer six questions shown below. 
-
-[https://www.rcsb.org Protein Data Bank](PDB) is the annotation dataset of human genes that I selected. 
+*At the end of Feb 4th class, we were told to choose an annotated gene database of human and answer six questions shown below. [https://www.rcsb.org Protein Data Bank](PDB) is my dataset of choice. 
 
 == Progression == 
 
@@ -64,7 +62,7 @@ At the end of Feb 4th class, we were told to choose an annotated gene database o
 
 
 
-# What identifiers are associated with these annotations?
+==== What identifiers are associated with these annotations? ====
 
 *All four members of PDB use the same PDB identifier.  
 *PDB identifiers are characterized by its four-character alphanumeric identifier, or PDB ID. For example, [https://www.rcsb.org/structure/3I40 3I40] is the PDB ID for Human Insulin. 
