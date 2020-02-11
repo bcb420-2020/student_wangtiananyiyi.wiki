@@ -32,29 +32,37 @@ At the end of Feb 4th class, we were told to choose an annotated gene database o
 
 # What sort of information does it offer us?
 
-3D structural information of Protein and Nucleic Acid. In fact, according to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], RCSB PDB was the first of its kind- a database for 3D macromolecular structures- when it was established in 1971, with the vision that PDB will provide 3D macromolecular data freely and publicly worldwide. 
+* 3D structural information of Protein and Nucleic Acid. 
+* These 3D data are available freely and publicly to everyone around the world. 
+* RCSB PDB also offer commercial molecule visualization program, according to [https://www.rcsb.org/pages/about-us/index About_RCSB_PDB] 
+* According to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], RCSB PDB was the first of its kind- a database for 3D macromolecular structures- when it was established in 1971, with the vision that PDB will provide 3D macromolecular data freely and publicly worldwide. 
 
 # When and where was it published? 
 
-According to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], PDB was established in 1971 at Brookhaven National Laboratory in Upton, New York.
-
-
+* According to [https://www.rcsb.org/pages/about-us/history Historical_Timeline], PDB was established in 1971 
+* Location of first establishment is at the Brookhaven National Laboratory in Upton, New York.
 
 # Was it published?
 
-Yes! PDB data is published and freely accessible to everyone, according to [https://www.rcsb.org/pages/about-us/index About_RCSB_PDB] 
+* Yes! In 1971 it contained seven macromolecular structures. 
+* However, high-quality data, after rigorous and lengthy review processes, did not get published until 1998. 
+* Now, almost all of RCSB PDB data are published and freely accessible to everyone, according to [https://www.rcsb.org/pages/about-us/index About_RCSB_PDB] 
 
 # Is this annotation set updated regularly or is it a static source?
 
-RCSB PDB is updated constantly as it not only directly accepts data from biochemist, but also new ones from PDBj, PDBe and BMRB. RCSB PDB's higher frequency of updating and integrating scientists from all over the world is one of the core reasons I favour and chose PDB as my annotated data base. 
+* RCSB PDB is not only updated regularly, but also updated more constantly than PDBe, PDBj and BMRB. 
+* Reason: RCSB PDB receive data both directly and indirectly through PDBj, PDBe and BMRB.
+* This is one of the core reasons I favour and chose PDB as my annotated data base. 
 
 # Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 How is the data formatted and released? Does it exist in some sort of standard file format?
 
-Data can be downloaded from [https://www.rcsb.org/pages/download_features#Structures]. 
+* Data can be downloaded from [https://www.rcsb.org/pages/download_features#Structures]. 
+
 
 # What identifiers are associated with these annotations?
 
-All four members of PDB use the same PDB identifier.  PDB identifiers are characterized by its four-character alphanumeric identifier, or PDB ID. For example, [https://www.rcsb.org/structure/3I40 3I40] is the PDB ID for Human Insulin. 
+*All four members of PDB use the same PDB identifier.  
+*PDB identifiers are characterized by its four-character alphanumeric identifier, or PDB ID. For example, [https://www.rcsb.org/structure/3I40 3I40] is the PDB ID for Human Insulin. 
 
 
