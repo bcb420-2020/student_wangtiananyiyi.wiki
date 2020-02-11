@@ -73,9 +73,9 @@ N/A
 [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment 1 instruction page]
 === Date and Time ===
 * Started: Sunday , Jan 27, 2020
-* Complete: Friday, Feb , 2020
+* Complete: Friday, Feb 8 , 2020
 * Duration estimation: 4 hours
-* Duration de facto: 
+* Duration de facto: 10 hours
 
 === Objectives ===
 Objective:
@@ -103,7 +103,7 @@ Objective:
 
 #[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664] fulfills all five prongs. Its publication date is Dec 04, 2019. 
 
-===== Downloding dataset ====
+===== Downloding dataset =====
 # Downloading GSE125664 from Gene Expression Omnibus (GEO) to my machine. 
 # In RStudio, '''Download''' the "Biocmanager" package and '''install''' the GEOquery package, before '''Library''' the package to be read into RStudio from my machine, as the step above.
 '''MISTAKE RECORD''' : In '''Biocmanager::install (GEOquery)''', install is the '''function''' 
@@ -114,7 +114,7 @@ Objective:
 # use read.csv to read GSE125664 into RStudio as data frames. The new data frame is named as "expected" . Now ready for future manipulation ! 
 
 
-===== Manipulation of GSE125664 data (exp) ======
+===== Manipulation of GSE125664 data (exp) =====
 
 # On colname(exp), I was surprised by that the first column name is ""
 # Hence, remove the first column and reassign it as a new column in the end - Name column 10 
