@@ -1,0 +1,39 @@
+__TOC__  
+
+==Time==  
+Estimate: 1 hour 
+Actual: 
+Date Started:
+Date Completed
+
+== Background ==
+
+At the end of Feb 4th class, we were told to choose an annotated gene database of human and answer six questions shown below. 
+
+[https://www.rcsb.org Protein Data Bank](PDB) is the annotation dataset of human genes that I selected. 
+
+== Homework questions == 
+What sort of data is it? 
+
+*[https://www.rcsb.org Protein Data Bank](PDB), albeit what its name containing solely protein, include three-dimensional (3D) structural information from both '''protein''' and ''''nucleic acid'''. 
+*Three ways- X-Crystallography(XRC), Nuclear Magnetic Resonance spectroscopy (NMR spectroscopy), and cryogenic electron microscopy (cryo-EM) 
+*Data were contributed by biochemist around the world. 
+
+
+
+
+What sort of information does it offer us?
+
+When and where was it published? 
+
+Was it published?
+
+Is this annotation set updated regularly or is it a static source?
+
+Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+How is the data formatted and released? Does it exist in some sort of standard file format?
+
+What identifiers are associated with these annotations?
+
+
+
