@@ -12,9 +12,12 @@ Date Completed:
 This homework is an exercise for '''enrichment analysis'''. Specifically,Run[https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this query set] on [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with parameters
 1 Data sources : Reactome, Go biologoical process, and Wiki pathways
 2 Multiple hypothesis testing - Benjamini hochberg
-
+ 
 ==Progress==
-# 
+# Copied [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this Gene list] onto [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with 'query' selected above the window in which gene lists were pasted. 
+# Select the parameters under "advanced option", by checking off all checked boxes except for the three specified parameters.
+# Running query by click ' run query' below the window
+
 ==Answers==
 1 What is the top term returned in each data source?
 
