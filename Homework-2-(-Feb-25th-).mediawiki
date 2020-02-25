@@ -9,13 +9,13 @@ Date Started: 2020-02-24 <br>
 Date Completed:   <br>
 
 ==Homework Overview==
-This homework is an exercise for '''enrichment analysis'''. <br>Specifically,Running [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this query set] on [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with parameters shown below
+This homework is an exercise for [https://en.wikipedia.org/wiki/Gene_set_enrichment_analysis '''enrichment analysis''']. <br>Specifically,Running [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this query set] on [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with parameters shown below
 # Data sources : Reactome, Go biological process, and Wiki pathways
 # Multiple hypothesis testing - Benjamini hochberg
  
 ==Progress==
 # Copied [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this Gene list] onto [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with 'query' selected above the window in which gene lists were pasted. 
-# Select the parameters under "advanced option", by checking off all checked boxes except for the three specified parameters.
+# Select the parameters under "Data Sources", by checking off all checked boxes except for the three specified parameters.
 # Running query by click ' run query' below the window
 
 ==Answers==
