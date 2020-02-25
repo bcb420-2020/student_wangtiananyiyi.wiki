@@ -12,7 +12,7 @@ Date Completed:   <br>
 This homework is an exercise for [https://en.wikipedia.org/wiki/Gene_set_enrichment_analysis '''enrichment analysis''']. <br>Specifically,Running [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this query set] on [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with parameters shown below
 # Data sources : Reactome, Go biological process, and Wiki pathways
 # Multiple hypothesis testing - Benjamini hochberg
- 
+
 ==Progress==
 # Copied [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this Gene list] onto [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with 'query' selected above the window in which gene lists were pasted. 
 # Select the parameters under "Data Sources", by checking off all checked boxes except for the three specified parameters.
@@ -29,3 +29,14 @@ Change g:profiler settings so that you limit the size of the returned genesets. 
 4 Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
 5 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+
+== Future Direction ==
+A list is compiled for further practice 
+#[https://en.wikipedia.org/wiki/Gene_ontology GO]
+# Markdown languages
+# HTML
+# Linux
+# JAVA
+# Emselble
+# g:Profiler 
+# Enrichment Analysis
