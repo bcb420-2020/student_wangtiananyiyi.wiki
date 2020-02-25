@@ -4,9 +4,9 @@ __TOC__
 
 ==Time==
 Estimate: 1.5 hrs <br>
-Actual:    <br>
+Actual:    3.5 hr <br>
 Date Started: 2020-02-24 <br>
-Date Completed:   <br>
+Date Completed:   2020-02-25 <br>
 
 ==Homework Overview==
 This homework is an exercise for [https://en.wikipedia.org/wiki/Gene_set_enrichment_analysis '''enrichment analysis''']. <br>Specifically,Running [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt this query set] on [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] with parameters shown below
@@ -36,8 +36,10 @@ WP: 45
 Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
 4 Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+( In Lecture ) 
 
 5 Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+(In Lecture ) Yes it is returned. 
 
 == Future Direction ==
 A list is compiled for further practice 
