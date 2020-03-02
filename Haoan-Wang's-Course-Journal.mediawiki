@@ -15,7 +15,13 @@ __TOC__
 # Start the very first course journal
 # Docker ( Download , Installation , learn )
 
-
+=== Progress === 
+# loading the dataset from Assigment 1 as an R object named 'exp.filtered.RData'
+# Selecting and define a new R object consisting of 'Healthy control' (H-Neuron#) & 'Resistant patients' (R-Neuron#) to be used for differential expression analysis
+# Defining groups. Here I add one more step of assigning categories to H and NR.
+# Creating model ''' Spending almost 3 hours due to confusions between the normalization factors and CPM values'''.
+# Running the script above, obtaining a table with 16056 rows(distinct genes) and 4 columns (the 4 values)
+# Answering the first two question, before proceeding to plotting. 
 === Progress ===
 
 =====Git & Github =====
