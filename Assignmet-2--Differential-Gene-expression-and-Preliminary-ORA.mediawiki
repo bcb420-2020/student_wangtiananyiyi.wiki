@@ -1,0 +1,33 @@
+=Assignment 2=
+[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232 Assignment 2 instruction page]
+=== Date and Time ===
+* Started: Sunday , Feb 28, 2020
+* Complete: Friday, March , 2020
+* Duration estimation: 4 hours
+* Duration de facto: 10 hours
+
+=== Objectives ===
+Objective:
+[https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set Assignment 1] aims to set up a dataset with which I will be using for Assignment 2 and Assignment 3.
+
+
+=== Progress ===
+=====Building dataset=====
+# loading the dataset from Assigment 1 as an R object named 'exp.filtered.RData'
+# Selecting the three Healthy Groups (H-Neuron#) - colmun 1 to column 3 ,as the control 
+# Selecting the three Resistant patients(NR-Neuron#)- colmun 4 to column 6 as the Test condition. 
+# Naming the new dataset as countData.
+=====Calculate p-value=====
+# Calculate dispersion of countData, in preparation for further modelling. 
+# For the same reason above, normalization factor is calculated. 
+# As my dataset has only one factor, I chose exactTest. 
+# use the the function of topTags() to build a data-frame: Gene names as row names and with logFC, logCPM, P-value, and FDR (Note: FDR is to be used for multiple hypothesis testing.) 
+# see the data frame established. 
+# Answer questions 1 and 2 of the assignments. 
+=====Volcano plot=====
+# the code can be found from Lecture 6 slides. 
+# Choseing logFC as x-axis and P-value as y-axis.
+# Running the code. '''The range of the y-axis (P-Value) is too large'''
+# So I put a -log10 and the ''' y axis now is -log10(P-value)
+# Visualizing the volcano plot. Satisfied so move on to heatmap.
+=====Heatmap=====
