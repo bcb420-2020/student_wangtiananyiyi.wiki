@@ -31,7 +31,7 @@ Objective:
 # So I put a -log10 and the ''' y axis now is -log10(P-value)
 # Visualizing the volcano plot. Satisfied so move on to heatmap.
 =====Heatmap=====
-=======First try with ggplot2=======
+======First try with ggplot2======
 # On Querus, asked Ruth if can use ggplot2. Ruth replied saying ''' using whatever packages we wan'''. Further, '''Ruth pointed out that in fact ggplot2 is in our course's docker'''
 # '''Reflection''': the above incident suggesting I need to use and clarify confusions about Docker.
 # install ggplot2 package, and using the help function to learn how to plot heat map using ggplot2
@@ -40,10 +40,17 @@ Objective:
 # Went to [ https://www.r-graph-gallery.com/79-levelplot-with-ggplot2.html the R Graph Gallery] to find how to resolve. ''''' Took almost 2.5 hours but still not successful'''
 # Later， on asking a PhD student in Bioinformatics, he advised me ‘’‘ not to use ggplot2 to draw heat map'''
 
-=======Pheat Package =======
+======Pheat Package ======
 # install.packages() to install Pheat , before library() it into workspace.
 #'''Note: using quotation every time, although library not require quotation around package names!!! But to be safe ALWAYS PUTTING QUOTATION MARKS AROUND PACKAGE NAMES''' 
 # Pheat package is more straightforward in drawing heat map.
 # Drawing and visualize heat map
 # ''' AGAIN same problem ''': Run the code, but heat map does not look informative in that '''each dendrograms are too squeezed together and hence not visible '''
 # Replace the p-threshold used to define data ranges with ''' the first 100 genes''''. Note that these gees were already in order from high to low. Therefore choosing [ 1:100 ] preserves trends in colour while rendering each dendrograms visible.
+
+=====G.Profiler(GSEA)=====
+# use '''write.table()''' to save 1) all differentially, 2) up-regulated, and 3) down-regulated gene names into a file in my working directory(wd)
+# '''realized that the first name- row 1- is letter x not a gene name ''' for all three files just generated.
+#So I delete row 1 from all three files
+# go onto [https://biit.cs.ut.ee/gprofiler/gost g profiler]
+
