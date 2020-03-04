@@ -69,5 +69,7 @@ Objective:
 # '''Postsynaptic activity responses ''', in response to '''extracellular''', 5-HT of R- and NR- patients derived neurones 
 ====== Conclusion of Vadodaria et al.(2019)======
 # '''postsynaptic forebrain hyperactivity downstream'''  the upregulated excitatory serotonergic receptors SSRI treatment may play a role in the '''SSRI resistance''' observed in '''NR'''('''Non-Remitter''' or SSRI-Resistant) patients in MDD.
-
+# Pharmacological '''blockade''' of the upregulated expression of 5-HT2A and 5-HT7 receptors partially '''rescued 5-HT- induced hyperactivity in NR'''- patient-derived neurons.
+# '''5-HT caused hyperactivity in NR neurons''' '''''in contrast to''''' what was observed in neurons from neurotypical( aka Healthy/'''H''' groups) '''and''' '''R''' groups.
+# For example, '''Lurasidone''', '''a high-affinity antagonist of 5-HT2A and 5-HT7 receptors''' and found that it was '''sufficient for blocking 5-HT-induced hyperactivity in NR neurons'''. 
 
