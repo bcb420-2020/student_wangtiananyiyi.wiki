@@ -31,7 +31,7 @@ Objective:
 # So I put a -log10 and the ''' y axis now is -log10(P-value)
 # Visualizing the volcano plot. Satisfied so move on to heatmap.
 =====Heatmap=====
-======First try with ggplot2======
+======First (unsuccessful) attempt with ggplot2======
 # On Querus, asked Ruth if can use ggplot2. Ruth replied saying ''' using whatever packages we wan'''. Further, '''Ruth pointed out that in fact ggplot2 is in our course's docker'''
 # '''Reflection''': the above incident suggesting I need to use and clarify confusions about Docker.
 # install ggplot2 package, and using the help function to learn how to plot heat map using ggplot2
