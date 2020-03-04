@@ -61,8 +61,13 @@ Objective:
 # click '''detailed result'''
 # Compare with the Literature - Vadodaria et al. (2019)
 ===== Vadodaria et al. (2019) Notes & Progress =====
+
+====== Experimental Method ======
+#  '''NR neurones''' were incubated from the '''Nonremitter''' patients' ''' iPSCs'''(induced Pluripotent Stem Cells),
+#  '''R neurones''' were incubated from the '''remitter''' (responsive to treatment) patients.
+
+
 ====== Conclusion of Vadodaria et al.(2019)======
-# '''postsynaptic forebrain hyperactivity downstream''' of SSRI treatment may play a role in the '''SSRI resistance''' observed in '''NR'''('''Non-Remitter''' or SSRI-Resistant) patients in MDD.
-# 
+# '''postsynaptic forebrain hyperactivity downstream'''  the upregulated excitatory serotonergic receptors SSRI treatment may play a role in the '''SSRI resistance''' observed in '''NR'''('''Non-Remitter''' or SSRI-Resistant) patients in MDD.
 
 
