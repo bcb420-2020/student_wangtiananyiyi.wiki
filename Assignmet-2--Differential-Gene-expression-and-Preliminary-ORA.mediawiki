@@ -59,7 +59,10 @@ Objective:
 # Seven genes must have been found to be in more than one of the three database above. Follow the instruction to choose the one with higher number of GO annotations, or if same, choose the first one. Then click on ''' Rerun query''', an orange icon.
 # click '''exporting to png ''' under '''result''', for DEG, up-regulated, and down-regulated.
 # click '''detailed result'''
-
-
+# Compare with the Literature - Vadodaria et al. (2019)
+===== Vadodaria et al. (2019) Notes & Progress =====
+====== Conclusion of Vadodaria et al.(2019)======
+# '''postsynaptic forebrain hyperactivity downstream''' of SSRI treatment may play a role in the '''SSRI resistance''' observed in '''NR'''('''Non-Remitter''' or SSRI-Resistant) patients in MDD.
+# 
 
 
