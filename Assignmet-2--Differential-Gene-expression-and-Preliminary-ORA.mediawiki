@@ -51,6 +51,15 @@ Objective:
 =====G.Profiler(GSEA)=====
 # use '''write.table()''' to save 1) all differentially, 2) up-regulated, and 3) down-regulated gene names into a file in my working directory(wd)
 # '''realized that the first name- row 1- is letter x not a gene name ''' for all three files just generated.
-#So I delete row 1 from all three files
-# go onto [https://biit.cs.ut.ee/gprofiler/gost g profiler]
+# So I delete row 1 from all three files
+# go onto [https://biit.cs.ut.ee/gprofiler/gost g profiler], click '''upload query''' - select the three files<br>
+- selected and uploaded three files named '''row names.DEG''', ''' row names.up.regulated''', and ''' row names.down.regulated'''
+# under '''option''', check only '''GO biological process''', '''Reactome''', '''WikiPathways'''
+# click ''' Run query''', the orange button 
+# Seven genes must have been found to be in more than one of the three database above. Follow the instruction to choose the one with higher number of GO annotations, or if same, choose the first one. Then click on ''' Rerun query''', an orange icon.
+# click '''exporting to png ''' under '''result''', for DEG, up-regulated, and down-regulated.
+# click '''detailed result'''
+
+
+
 
