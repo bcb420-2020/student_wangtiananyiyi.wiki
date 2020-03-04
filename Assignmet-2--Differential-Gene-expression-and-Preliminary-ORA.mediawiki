@@ -65,8 +65,8 @@ Objective:
 ====== Experimental Method ======
 #  '''NR neurones''' were incubated from the '''Nonremitter''' patients' ''' iPSCs'''(induced Pluripotent Stem Cells),
 #  '''R neurones''' were incubated from the '''remitter''' (responsive to treatment) patients.
-
-
+#  5-HT to mimic '''actions of SSRI'''(Insight: Be clear if it's SSRI or serotonin. My inability to understand the conclusion thus far may be due to this mistake)
+# '''Postsynaptic activity responses ''', in response to '''extracellular''', 5-HT of R- and NR- patients derived neurones 
 ====== Conclusion of Vadodaria et al.(2019)======
 # '''postsynaptic forebrain hyperactivity downstream'''  the upregulated excitatory serotonergic receptors SSRI treatment may play a role in the '''SSRI resistance''' observed in '''NR'''('''Non-Remitter''' or SSRI-Resistant) patients in MDD.
 
