@@ -24,6 +24,8 @@ Objective:
 # use the the function of topTags() to build a data-frame: Gene names as row names and with logFC, logCPM, P-value, and FDR (Note: FDR is to be used for multiple hypothesis testing.) 
 # see the data frame established. 
 # Answer questions 1 and 2 of the assignments. 
+# P-value were determined through reference from [https://www.statisticshowto.datasciencecentral.com/p-value/ P value cut-off guide]
+# Bonferronni was chosen. [https://www.statisticshowto.datasciencecentral.com/benjamini-hochberg-procedure/ Bonferronni guide & examples]
 =====Volcano plot=====
 # the code can be found from Lecture 6 slides. 
 # Choseing logFC as x-axis and P-value as y-axis.
