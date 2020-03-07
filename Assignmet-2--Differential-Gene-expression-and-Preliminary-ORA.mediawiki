@@ -2,9 +2,9 @@
 [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232 Assignment 2 instruction page]
 === Date and Time ===
 * Started: Sunday , Feb 28, 2020
-* Complete: Friday, March , 2020
+* Complete: Friday, March 6, 2020
 * Duration estimation: 4 hours
-* Duration de facto: 10 hours
+* Duration de facto: 20 hours
 
 === Objectives ===
 Objective:
