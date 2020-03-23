@@ -1,3 +1,13 @@
 
 == progress==
 * [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download GSEA]
+
+
+* Expression Dataset: established via sublime text , outputting the file  cpms.exp.filtered.txt
+
+* Phenotype: Healthy and Nonremitter, Phenotype.cls
+
+* Gene Set:
+
+==== GSEA Result===
+[file:///Users/haoanwang./gsea_home/output/mar22/my_analysis.Gsea.1584934327256/index.html]
