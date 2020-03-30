@@ -4,7 +4,7 @@ __TOC__
 ==progress==
 
 ===Downloading & Loading GSEA Softwre===
-;[https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download GSEA]
+[https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download.GSEA]
 ;Loading Data
 *Expression Dataset: established via sublime text , outputting the file  cpms.exp.filtered.txt
 *Phenotype: Healthy and Nonremitter, Phenotype.cls
