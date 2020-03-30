@@ -1,21 +1,21 @@
 
 __TOC__
 
-== progress==
+==progress==
 
-
-* [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download GSEA]
-* Loading Data
-;Expression Dataset: established via sublime text , outputting the file  cpms.exp.filtered.txt
-;Phenotype: Healthy and Nonremitter, Phenotype.cls
-
-* Run GSEA
-;Gene Set selected:
-*Hallmark 
-*(curated):Biocart, Kegg, Reactome, pig, 
-*(Gene Ontology): all Go
+===Downloading & Loading GSEA Softwre===
+;[https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download GSEA]
+;Loading Data
+*Expression Dataset: established via sublime text , outputting the file  cpms.exp.filtered.txt
+*Phenotype: Healthy and Nonremitter, Phenotype.cls
+;Run GSEA
+【 https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?xtools_gsea_Gsea here】 for instruction. 
+Gene Set selected:
+* (Hallmark): h.all.v7.0.symbols.gmt
+*(curated c2.cp.v7.0.symbols.gmt):Biocart, Kegg, Reactome, pid, 
+*(Gene Ontology): c5.all.v7.0.symbols.gmt
   
-*running analysis 【 https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?xtools_gsea_Gsea here】 for instruction. 
+*running analysis 
 
-==== GSEA Result===
+====Result===
 [file:///Users/haoanwang./gsea_home/output/mar22/my_analysis.Gsea.1584934327256/index.html]
