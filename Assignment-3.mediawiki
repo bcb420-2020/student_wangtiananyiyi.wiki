@@ -16,8 +16,8 @@ Gene Set selected:
 *(Gene Ontology): c5.all.v7.0.symbols.gmt
   
 ===Cytoscape===
-#downloading from [ ]
+#downloading from [https://cytoscape.org here]
 #install enrichment map: apps - app manager - enrichmentMap 
 
-====Result===
+===Result===
 [file:///Users/haoanwang./gsea_home/output/mar22/my_analysis.Gsea.1584934327256/index.html]
