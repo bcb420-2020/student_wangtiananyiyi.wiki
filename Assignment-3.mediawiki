@@ -9,32 +9,45 @@ Date Started: March 6th, 2020
 Date Completed: April 
 
 ==progress==
-===1.Downloading & Loading GSEA 4.0.3 Softwre===
-
-===2.Enrichment Analysis - GSEA 4.0.3===
+===1 Downloading & Loading GSEA 4.0.3 Softwre===
 [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download.GSEA]
-====2a Data Preparation====
+
+===2 Enrichment Analysis - GSEA 4.0.3===
+
+====2.2  Data Preparation====
 *Expression Dataset: established via sublime text , outputting the file  cpms.exp.filtered.txt
 *Phenotype: Healthy and Nonremitter, Phenotype.cls
-====2b Loading Data====
+
+====2.2  Loading Data====
 Instructions were found [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?xtools_gsea_Gsea here].
 # ''' Load Data ''' 
 # '''Method 1'''
-====2c Gene Set selected====
+
+====2.3  Gene Set selected====
 * (Hallmark): h.all.v7.0.symbols.gmt
 * (curated c2.cp.v7.0.symbols.gmt):Biocart, Kegg, Reactome, pid, 
 * (Gene Ontology): c5.all.v7.0.symbols.gmt
-===Enrichment Map Building - Cytoscape===
-====Preparation==== 
+
+===3 Enrichment Map Building - Cytoscape===
+
+====3.1 Preparation==== 
 # Downloading from [https://cytoscape.org here]
 # Running '''Enrichment Map Visualization''' in GSEA 4.0.3 with Cytoscape open. 
 # Enrichment Map was generated in less than 2 minutes.
 # Installing enrichment map: apps - app manager - enrichmentMap 
 
-====Enrichment Map auto-annotation====
-* The map initially generated was messy, marked by each node's long labels spanning several adjacent nodes, causing confusions. This was resolved at ''' control panel ''' -> ''' Style ''' -> Label 
-* Colouring: Red and blue colour have been the de facto colour for up-relation and down-regulation respectively. However, this is ONLY the case when when p-value were calculated with Test Group minus Control Groups. Mine was calculated in the reverse: Healthy vs NR. Therefore, ''' BLUE is UP''' while ''' RED is DOWN''' in my enrichment map.
+====3.2 Enrichment Map auto-annotation====
+#The map initially generated was messy, marked by each node's long labels spanning several adjacent nodes, causing confusions. This was resolved at ''' control panel ''' -> ''' Style ''' -> Label 
+#Colouring: Red and blue colour have been the de facto colour for up-relation and down-regulation respectively. However, this is ONLY the case when when p-value were calculated with Test Group minus Control Groups. Mine was calculated in the reverse: Healthy vs NR. Therefore, ''' BLUE is UP''' while ''' RED is DOWN''' in my enrichment map.
 
+====3.2 Autoannotate Summary Network====
+
+* '''Control Panel(left)''' -> '''Autoannotate''' -> (under Menu icon) ''' Create Summary Network''' -> ''' Clusters & Unclustered Nodes'''
+
+====3.3 Signature Analysis====
+
+#'''Control Panel(left)''' -> '''EnrichmentMap'''-> '''Data Set''' -> '''Add Signature Gene Sets'''
+#'''Control Panel(left)''' -> '''Style''' -> check both boxes '''Show Charts Labels''' and '''Publication-Ready'''
 
 ===Result===
 [file:///Users/haoanwang./gsea_home/output/mar22/my_analysis.Gsea.1584934327256/index.html]
