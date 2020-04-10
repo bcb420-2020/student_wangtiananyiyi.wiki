@@ -9,20 +9,18 @@ Date Started: March 6th, 2020
 Date Completed: April 
 
 ==progress==
-===Downloading & Loading GSEA 4.0.3 Softwre===
+===1.Downloading & Loading GSEA 4.0.3 Softwre===
 
-===Enrichment Analysis - GSEA 4.0.3===
+===2.Enrichment Analysis - GSEA 4.0.3===
 [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb Download.GSEA]
-====Data Preparation====
+====2a Data Preparation====
 *Expression Dataset: established via sublime text , outputting the file  cpms.exp.filtered.txt
 *Phenotype: Healthy and Nonremitter, Phenotype.cls
-====Loading Data====
+====2b Loading Data====
 Instructions were found [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?xtools_gsea_Gsea here].
 # ''' Load Data ''' 
 # '''Method 1'''
-
-
-Gene Set selected:
+====2c Gene Set selected====
 * (Hallmark): h.all.v7.0.symbols.gmt
 * (curated c2.cp.v7.0.symbols.gmt):Biocart, Kegg, Reactome, pid, 
 * (Gene Ontology): c5.all.v7.0.symbols.gmt
